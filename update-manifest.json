@@ -1,0 +1,24 @@
+{
+    "version": "3.0.45",
+    "notes": "• Botões de ligar e desligar em verde neon, no painel e em Todas as opções\n• Desligado agora fica cinza escuro, para diferenciar melhor do ligado\n• Dados pessoais do dono saíram do código do plugin",
+    "files": {
+        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.45/renderer.js",
+        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.45/renderer.css",
+        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.45/patcher.js",
+        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.45/preload.js"
+    },
+    "sha256": {
+        "renderer.js": "11840aa1a4b6e47675b045323818e571cc4dd8571d1edd4b59c1359ba20b7d6e",
+        "renderer.css": "960e84878448301a630099e87d26f2c162244b474e8eeefd9f0320d33f559f3c",
+        "patcher.js": "499e78a33d50e27cea38fc8ee61a0db9883f796872c9514b22c900c19df4540b",
+        "preload.js": "5259ccfc49e976dfc6bdcde55007f286bd59e9c243b5a15d22a808910ff57f30"
+    },
+    "downloadUrl": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/NTH-Med-IA-Grok.zip",
+    "_como_usar": [
+        "Manifesto oficial: https://raw.githubusercontent.com/NTH18/nth-med-releases/main/update-manifest.json (já vem configurado no NTH Med a partir da v2.4.0).",
+        "A cada versão nova: publique os 4 arquivos de arquivos/dist em vX.Y.Z/, atualize version, notes, URLs e sha256 neste arquivo e no update-manifest.json da raiz, e troque o ZIP.",
+        "O NTH Med confere o sha256 de cada arquivo antes de instalar; se não bater, nada é alterado.",
+        "Também aceita 'dono/repo' ou https://github.com/dono/repo (lê a última Release pela API do GitHub).",
+        "Só URLs https:// são aceitas. A atualização só aparece quando 'version' for MAIOR que a versão instalada."
+    ]
+}
