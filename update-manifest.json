@@ -1,14 +1,14 @@
 {
-    "version": "3.0.49",
-    "notes": "• RV do perdedor aparece na hora, junto com o Pagar liberado, sem esperar a chave Pix\n• Para isso, o plugin aceita como vencedor quem mandou o print dizendo que ganhou (\"win\", \"ganhei\", \"vitória\")\n• RV do próprio vencedor continua sem etiqueta e sem liberar o Pagar",
+    "version": "3.0.50",
+    "notes": "• Jogador escrever \"win\", \"ganhei\" ou \"vitória\" não conta mais como prova de que ganhou\n• Jogador escrever \"win adm\" ou \"+v\" também não inicia mais a contagem do Pagar: só vale do bot, de você ou da equipe\n• RV do perdedor libera quando há prova: +v, resultado do bot, chave Pix ou vitória lida no print",
     "files": {
-        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.49/renderer.js",
-        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.49/renderer.css",
-        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.49/patcher.js",
-        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.49/preload.js"
+        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.50/renderer.js",
+        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.50/renderer.css",
+        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.50/patcher.js",
+        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.50/preload.js"
     },
     "sha256": {
-        "renderer.js": "9c0d2e24db822879e3462906c2831d39978103e813620cb204bc141dc0da993c",
+        "renderer.js": "b6f6761b543691c15ad6b289bddd92ed1ca92e5008c0fc1a78ba831362f2904c",
         "renderer.css": "9b2c2b0807e3e65affa605445e689185e6ee1eaf9688578d953e54a1faa2f65d",
         "patcher.js": "d5e311a8ff7cedbc2ab224700a27eceea13a5120220a160d24c49e6e178312a8",
         "preload.js": "5259ccfc49e976dfc6bdcde55007f286bd59e9c243b5a15d22a808910ff57f30"
