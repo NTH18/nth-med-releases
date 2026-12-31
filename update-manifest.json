@@ -1,14 +1,14 @@
 {
-    "version": "3.0.47",
-    "notes": "• Lucro do dia corrigido: pagamentos que ficavam de fora agora entram na conta\n• Resumo mostra quantas filas ainda estão sem pagar e desde que horas está contando\n• \"Pagas hoje\" agora mostra o número certo\n• Meet: escolha outra conta Google para entrar no seu lugar (Todas as opções > Tela e análise)\n• Sem essa outra conta, ele não entra mais sozinho com a sua",
+    "version": "3.0.48",
+    "notes": "• Etiqueta de Análise não aparece mais por causa do nick de um jogador (ex.: alguém chamado \"analise\" na sala)\n• O mesmo vale para as outras etiquetas: os nicks na lista da sala e no placar não são mais lidos",
     "files": {
-        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/renderer.js",
-        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/renderer.css",
-        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/patcher.js",
-        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/preload.js"
+        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.48/renderer.js",
+        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.48/renderer.css",
+        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.48/patcher.js",
+        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.48/preload.js"
     },
     "sha256": {
-        "renderer.js": "5f29803e2e1a1013c397341101f82d20ec4ba12e76a333094e3460fc7463f7e5",
+        "renderer.js": "1126f3ee814ed6ae2ced05b25cd1f9f54a9b7dc3971ca2b9b56aec0b220a27aa",
         "renderer.css": "9b2c2b0807e3e65affa605445e689185e6ee1eaf9688578d953e54a1faa2f65d",
         "patcher.js": "d5e311a8ff7cedbc2ab224700a27eceea13a5120220a160d24c49e6e178312a8",
         "preload.js": "5259ccfc49e976dfc6bdcde55007f286bd59e9c243b5a15d22a808910ff57f30"
