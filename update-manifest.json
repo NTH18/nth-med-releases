@@ -1,16 +1,16 @@
 {
-    "version": "3.0.46",
-    "notes": "• Meet: o Chrome entra sozinho em segundo plano nos Meets das suas filas, sem microfone e sem câmera\n• Resumo do dia no painel: filas mediadas, pagamentos, total pago e lucro\n• Histórico do jogador: botão direito no nome da pessoa\n• Cópia de segurança da lista de suspeitos neste PC, com os prints\n• Falar de tela num chat comum não abre mais a janela de enviar Meet",
+    "version": "3.0.47",
+    "notes": "• Lucro do dia corrigido: pagamentos que ficavam de fora agora entram na conta\n• Resumo mostra quantas filas ainda estão sem pagar e desde que horas está contando\n• \"Pagas hoje\" agora mostra o número certo\n• Meet: escolha outra conta Google para entrar no seu lugar (Todas as opções > Tela e análise)\n• Sem essa outra conta, ele não entra mais sozinho com a sua",
     "files": {
-        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.46/renderer.js",
-        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.46/renderer.css",
-        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.46/patcher.js",
-        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.46/preload.js"
+        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/renderer.js",
+        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/renderer.css",
+        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/patcher.js",
+        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.47/preload.js"
     },
     "sha256": {
-        "renderer.js": "b96bef82b78cbd3d3e2718fc250209915677eaef93f0e3aa6928f10972223cb0",
-        "renderer.css": "75e4d9fa1cf6963f03f96f6f769d6ce48023830c5877cc7fed0e8e3a5581bff1",
-        "patcher.js": "473e08b5e1828c68dbc0a3ca67b67ddbac240ccf4806276ff69b9e5253d77f6c",
+        "renderer.js": "5f29803e2e1a1013c397341101f82d20ec4ba12e76a333094e3460fc7463f7e5",
+        "renderer.css": "9b2c2b0807e3e65affa605445e689185e6ee1eaf9688578d953e54a1faa2f65d",
+        "patcher.js": "d5e311a8ff7cedbc2ab224700a27eceea13a5120220a160d24c49e6e178312a8",
         "preload.js": "5259ccfc49e976dfc6bdcde55007f286bd59e9c243b5a15d22a808910ff57f30"
     },
     "downloadUrl": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/NTH-Med-IA-Grok.zip",
