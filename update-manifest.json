@@ -1,14 +1,14 @@
 {
-    "version": "3.0.51",
-    "notes": "• Encerrar a fila: clica no botão do bot assim que ele aparece, e continua mesmo se você sair da fila\n• Se a fila não encerrar, aparece um aviso com o nome dela\n• Pagar só começa a contar com Partida Finalizada do bot, histórico lido com a hora batendo, ou +v\n• Chave Pix e print sem ler não contam mais como prova de quem ganhou",
+    "version": "3.0.52",
+    "notes": "• Quando perguntarem se o ADM está on, o plugin responde \"Sim!\" marcando a mensagem da pessoa\n• Só na fila, uma vez por pessoa a cada 3 minutos, e não responde com o PC parado\n• Dá para desligar em Todas as opções > Respostas rápidas",
     "files": {
-        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.51/renderer.js",
-        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.51/renderer.css",
-        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.51/patcher.js",
-        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.51/preload.js"
+        "renderer.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.52/renderer.js",
+        "renderer.css": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.52/renderer.css",
+        "patcher.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.52/patcher.js",
+        "preload.js": "https://raw.githubusercontent.com/NTH18/nth-med-releases/main/v3.0.52/preload.js"
     },
     "sha256": {
-        "renderer.js": "30490f50950c88b6089fad50e2a4776703be65dc4d48293dbfe7db27b464678a",
+        "renderer.js": "9e19f05e6dec758f904b0752a98f231bafd4c1940a264754a58e7fc7f22896da",
         "renderer.css": "9b2c2b0807e3e65affa605445e689185e6ee1eaf9688578d953e54a1faa2f65d",
         "patcher.js": "d5e311a8ff7cedbc2ab224700a27eceea13a5120220a160d24c49e6e178312a8",
         "preload.js": "5259ccfc49e976dfc6bdcde55007f286bd59e9c243b5a15d22a808910ff57f30"
